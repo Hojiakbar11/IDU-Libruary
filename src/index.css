@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@variant hover (&:hover);
+
+@layer components {
+  .sectionTittle {
+    @apply font-bold text-[44px] leading-20 text-[#021D1A];
+  }
+}
